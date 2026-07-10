@@ -1,0 +1,31 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# os
+.DS_Store
+Thumbs.db
+
+# build info
+node_modules/.tmp
+*.tsbuildinfo
+
+# headless render verification artifact
+dist-render-check.svg
+
+# test preset artifacts
+preset-*.svg
