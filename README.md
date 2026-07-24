@@ -6,8 +6,6 @@ the grid nodes -- circles, stars, polygons, petals, vesica lenses, rings, spiral
 polygons (enneagrams), and flower-of-life style motifs. Every pattern is described by a
 compact state object, is randomizable, and has a shareable URL. Exports to SVG and PNG.
 
-Full design spec: `docs/superpowers/specs/2026-07-10-polar-pattern-studio-design.md`.
-
 ## Stack
 
 Vite + TypeScript + Vue 3 (SFC). Rendering is SVG-native and declarative -- the mandala is a

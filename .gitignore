@@ -29,3 +29,5 @@ dist-render-check.svg
 
 # test preset artifacts
 preset-*.svg
+docs/superpowers/
+.claude/
